@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Event Playground">
+
+        <div class="slds-m-around_medium">
+            <label>HTML Input (event.target.value)</label>
+            <input type="text" oninput={handleHtmlInput} placeholder="Type something..." />
+        </div>
+
+        <div class="slds-m-around_medium">
+            <label>Lightning Input (event.detail.value)</label>
+            <lightning-input type="text" onchange={handleLightningInput} placeholder="Type something..." ></lightning-input>
+        </div>
+
+        <div class="slds-m-around_medium">
+            <label>Buttons using data-id</label>
+            <button data-id="123" onclick={handleButton}>Button A</button>
+            <button data-id="456" onclick={handleButton}>Button B</button>
+        </div>
+
+    </lightning-card>
+</template>

@@ -1,0 +1,7 @@
+<template>
+    <lightning-card>
+        <lightning-input type ="checkbox" label="show details" onchange={statusChanged}></lightning-input>
+<template if:true={flag}>we are in true block</template>
+<template if:false={flag}>we are in false block</template>
+    </lightning-card>
+</template>

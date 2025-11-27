@@ -1,0 +1,10 @@
+<template>
+    <lightning-input 
+        type="text" 
+        label="Search" 
+        value={searchText}
+        onchange={handleChange}>
+    </lightning-input>
+
+    <c-child-table search-key={searchText}></c-child-table>
+</template>

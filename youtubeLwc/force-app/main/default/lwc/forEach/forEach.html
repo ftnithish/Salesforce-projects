@@ -1,0 +1,21 @@
+<template>
+    <lightning-card>
+        <table class="slds-table slds-table_bordered">
+        <thead>
+            <tr>
+                <td>FirstName</td>
+                <td>LastName</td>
+                <td>Age</td>
+            </tr>
+        </thead>
+        <template for:each={studentList} for:item= "stud">
+            <tr key={stud.id}>
+            <td>{stud.fname}</td>
+            <td>{stud.lname}</td>
+            <td>{stud.age}</td>
+           </tr>
+        </template>
+</table>
+</lightning-card>
+
+</template>

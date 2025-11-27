@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Parent → Child Communication">
+
+        <template for:each={contacts} for:item="con">
+            <c-child-component
+                key={con.id}
+                selected-id={con.id}
+                selected-contact={con.name}
+                onnamechange={handleChange}
+                ondeletecontact={handleDelete}>
+            </c-child-component>
+        </template>
+
+        <template if:true={contacts}>
+            <p class="slds-m-around_medium">Total Contacts: {contacts.length}</p>
+        </template>
+
+    </lightning-card>
+</template>

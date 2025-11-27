@@ -1,0 +1,17 @@
+<template>
+    <div class="slds-box slds-m-around_small">
+        <lightning-input 
+            type="text" 
+            label="Select Contact"
+            value={selectedContact}
+            onchange={handleChange}>
+        </lightning-input>
+
+        <button 
+            class="slds-button slds-button_destructive slds-m-top_small"
+            data-id={selectedId}
+            onclick={handleClick}>
+            Delete
+        </button>
+    </div>
+</template>

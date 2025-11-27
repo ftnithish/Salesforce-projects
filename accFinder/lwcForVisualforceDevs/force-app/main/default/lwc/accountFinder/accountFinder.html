@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="Account Finder">
+        
+        <!-- Annual Revenue Input -->
+        <lightning-input
+            type="number"
+            label="Annual Revenue"
+            formatter="currency"
+            value={annualRevenue}
+            onchange={handleChange}>
+        </lightning-input>
+
+        <!-- Reset Button -->
+        <lightning-button 
+            label="Reset"
+            onclick={reset}
+            class="slds-m-top_small">
+        </lightning-button>
+
+        <!-- Accounts List -->
+        <template if:true={accounts}>
+            <template for:each={accounts} for:item="acc">
+                <p key={acc.Id}>{acc.Name}</p>
+            </template>
+        </template>
+
+    </lightning-card>
+</template>

@@ -1,0 +1,34 @@
+<template>
+    <lightning-card title="Account Search">
+        
+        <lightning-input 
+            label="Search by Name" 
+            value={searchKey}
+            onchange={handleChange}>
+        </lightning-input>
+
+        <lightning-button 
+            label="Search"
+            onclick={handleSearch}
+            class="slds-m-top_small">
+        </lightning-button>
+
+        <template if:true={loading}>
+            <lightning-spinner size="medium"></lightning-spinner>
+        </template>
+
+        <template if:true={paginatedData}>
+            <lightning-datatable
+                key-field="Id"
+                data={paginatedData}
+                columns={columns}>
+            </lightning-datatable>
+        </template>
+
+        <div class="slds-m-top_small">
+            <lightning-button label="Prev" onclick={prev}></lightning-button>
+            <lightning-button label="Next" onclick={next} class="slds-m-left_small"></lightning-button>
+        </div>
+
+    </lightning-card>
+</template>

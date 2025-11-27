@@ -1,0 +1,16 @@
+
+<template>
+    <lightning-card title="Publisher">
+        <lightning-input
+            type="text"
+            label="Enter Message"
+            onchange={handleChange}>
+        </lightning-input>
+
+        <lightning-button
+            class="slds-m-top_small"
+            label="Send Message"
+            onclick={publishMessage}>
+        </lightning-button>
+    </lightning-card>
+</template>
